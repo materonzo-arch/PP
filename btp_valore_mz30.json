@@ -3,8 +3,8 @@
   "isin": "IT0005583486",
   "currency": "EUR",
   "source": "https://www.borsaitaliana.it/borsa/obbligazioni/mot/btp/scheda/IT0005583486-MOTX.html?lang=it",
-  "last_updated": "2026-12-08T05:35:22.758940",
-  "total_entries": 699,
+  "last_updated": "2026-12-09T02:20:30.980741",
+  "total_entries": 700,
   "prices": [
     {
       "date": "2024-03-05",
@@ -2801,6 +2801,10 @@
     {
       "date": "2026-12-07",
       "value": 100.89
+    },
+    {
+      "date": "2026-12-08",
+      "value": 100.99
     }
   ]
 }
